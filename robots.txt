@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kandigaagroventures-glitch.github.io/kandigaagroventures/sitemap.xml
